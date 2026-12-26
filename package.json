@@ -31,7 +31,7 @@
     "@storybook/vue3-vite": "^10.2.15",
     "@vitejs/plugin-vue": "^6.0.4",
     "@vue/test-utils": "^2.4.6",
-    "happy-dom": "^20.0.0",
+    "happy-dom": "^21.0.4",
     "storybook": "^10.2.15",
     "typescript": "^5.9.3",
     "vite": "^7.3.1",
